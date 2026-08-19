@@ -1,0 +1,7 @@
+{
+  "name": "I.K.S.I",
+  "description": "Enterprise-grade School & College Management System with multi-theme support, principal credential governance, dynamic updates broadcast, and tailored portals for Principal, Teacher, and Student.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
